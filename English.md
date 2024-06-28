@@ -31,8 +31,9 @@ echo "HELLO" > /dev/ttyS0
 # Use ttyUSB0 instead of ttyS0 if you are using an USB-UART adapter.
 ```
 
-
+# Connect ATtiny13 to RS232-port
 ![RS232 to UART converter](https://github.com/little-brother/attiny13-serial-display/blob/main/images/RS232toUART.png)
 
+# Connect ATtiny13 and SSD1306 display
 ![ATTiny13 and SSD1306 connections](https://github.com/little-brother/attiny13-serial-display/blob/main/images/ATtiny13-SDD1306.png)
 
