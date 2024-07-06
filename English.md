@@ -31,6 +31,11 @@ echo "HELLO" > /dev/ttyS0
 # Use ttyUSB0 instead of ttyS0 if you are using an USB-UART adapter.
 ```
 
+You can control a font by `@`-modifier. The next modifiers are available: `@0` - a full-size font 20x32px (default), `@1` - a narrow font 10x32px, `@2`/`@3`/`@4` - a small font 10x16px aligned to top/middle/bottom.<br>
+
+![Example](https://github.com/little-brother/attiny13-serial-display/assets/20204037/e87b1504-67ba-4f83-9060-6e1d4134fa5a)<br>
+_Example `@3CPU @066@3C`_
+
 # Connect ATtiny13 to RS232-port
 ![RS232 to UART converter](https://github.com/little-brother/attiny13-serial-display/blob/main/images/RS232toUART.png)
 
